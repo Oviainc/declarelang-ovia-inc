@@ -1,3 +1,27 @@
+> **Ovia Inc fork reference:** This repository is a fork of [davidtemkin/declarelang](https://github.com/davidtemkin/declarelang), kept by Ovia Inc Studio Lab. Upstream credit: Declare is David Temkin's project, released under the MIT License, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
+
+# Declare, on the OVIA shelf
+
+![Ovia Inc — the Declare desktop, an application written in Declare itself, from the upstream project assets](apps/architecture/resources/desktop-mac.webp)
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+Declare sits on the OVIA interface shelf: a domain-specific language for user interfaces whose whole surface fits in a person's head, and inside an LLM's context window. That second property is the seat. When an agent writes the interface, the language it writes in has to be small enough to hold in context, strict enough to check, and complete enough to ship a real application; Declare is a working proof of that shape, with a desktop, a calendar, a documentation browser and its own homepage all written in the language, the homepage written by an LLM. On the shelf it informs two OVIA lines at once: context engineering, where surface size decides what an agent can reliably produce, and the agent tooling evaluations that test generated interfaces against real applications rather than demos.
+
+## Story
+
+The fork enters the collection from the premise stated on its own first page: SQL did this for queries, so a purpose-built language can do it for interfaces. The project answers with a language small enough to learn in one sitting and an ecosystem of applications written in it, including the field guide to birds in the apps folder and the desktop pictured above. We evaluate what an agent can build and maintain inside a constrained surface, how the compiler and runtime treat reactive state, and where a DSL beats a general framework when the author is a model. The fork stands near the fork point, a handful of commits behind upstream, and is held as a living reference for the interface work rather than a snapshot.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. Declare figure sur l'étagère des interfaces d'OVIA : un langage dédié aux interfaces utilisateur, assez petit pour tenir dans la fenêtre de contexte d'un modèle de langage, afin qu'un agent puisse écrire des applications complètes, bureau, calendrier et navigateur de documentation compris.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. Declare está en el estante de interfaces de OVIA: un lenguaje específico para interfaces de usuario, lo bastante pequeño para caber en la ventana de contexto de un modelo de lenguaje, para que un agente pueda escribir aplicaciones completas, con escritorio, calendario y navegador de documentación incluidos.
+
 # Declare
 
 **Declare is a domain-specific language for user interfaces.** Just as SQL is a DSL for
